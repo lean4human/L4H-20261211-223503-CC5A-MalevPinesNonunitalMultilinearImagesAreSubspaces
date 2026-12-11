@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Characteristic three is excluded. Fields such as the real numbers fail the root premise, while eligible finite fields are included.",
+      "clause": "coefficient-field",
+      "conclusion": "Both field premises govern the universal claim that each image is a linear subspace over that same field.",
+      "definitions": "The numeral three is interpreted in the field. A nonidentity element whose cube is one has multiplicative order three.",
+      "dependencies": "The field class supplies scalar operations and the vector space structures used by the evaluation and the subspace.",
+      "hypotheses": "Section Six assumes characteristic different from three and a primitive cube root of unity. The two Lean premises impose these conditions.",
+      "nonvacuity": "The field of seven elements satisfies both premises because the element two has multiplicative order three.",
+      "quantifiers": "The coefficient field is universally bound before the arity and polynomial, so every field satisfying both premises is included.",
+      "scope_and_credit": "The authors state the field conditions at the opening of Section Six on page six and define the root convention on page four.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unit of the ambient algebra supplies no coordinate in its scalar-part kernel. The formula also applies in characteristic two.",
+      "clause": "nonunital-algebra",
+      "conclusion": "Each input and output is in the three-dimensional scalar-part kernel, with precisely the multiplication inherited from the source algebra.",
+      "definitions": "The three coordinates in paper, rock and scissors order collect the contributions of the three squares and the six ordered mixed products.",
+      "dependencies": "Section Two supplies the basis product and scalar-part map. The paragraph before Lemma Eleven identifies the kernel as the algebra in question.",
+      "hypotheses": "The displayed product is bilinear. For every off-diagonal term the opposite factor order contributes to the same coordinate.",
+      "nonvacuity": "The three coordinate vectors form a basis over every admissible field, so the point space has the required dimension.",
+      "quantifiers": "Each permitted coefficient field fixes a three-coordinate space and a product on all pairs of its elements.",
+      "scope_and_credit": "The nonunital algebra and its realization as a kernel come from Malev and Pines in Sections Two and Six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Arity one is included and its variable gives the basic monomial. Arity zero is outside the question.",
+      "clause": "positive-arity-and-polynomials",
+      "conclusion": "The required equality is imposed for each evaluation separately, allowing the subspace to depend on the polynomial.",
+      "definitions": "A finite index type labels the variables. Each evaluation accepts one algebra element per index and returns an element of the same algebra.",
+      "dependencies": "The finite index type models the tuple of inputs and the function module gives pointwise addition and scalar multiplication.",
+      "hypotheses": "Positive natural arity represents integer arity at least one. The span premise limits the quantification to polynomial evaluations.",
+      "nonvacuity": "Every positive arity admits a fully bracketed product of all its variables. The zero evaluation is also in the span.",
+      "quantifiers": "Every positive arity and every evaluation in the stated span are universally quantified after the field premises.",
+      "scope_and_credit": "Section Two defines these polynomials and the statements near Lemma Eleven and Theorem Twelve specify their nonunital evaluation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A singleton support gives a variable projection. Larger supports allow every binary bracketing. The zero polynomial is the empty sum.",
+      "clause": "bracketed-monomials-and-span",
+      "conclusion": "The subspace requirement applies to the actual functions obtained by evaluating every admissible bracketed polynomial.",
+      "definitions": "Variable projections and binary products on disjoint supports generate the least closed family. In any full-support tree every variable occurs once.",
+      "dependencies": "Bilinearity supplies linearity in each input. Commutativity preserves evaluations when the two children at a product node are exchanged.",
+      "hypotheses": "Disjointness enforces multilinearity of the trees. The span describes finite combinations with coefficients in the given field.",
+      "nonvacuity": "A single variable already gives an allowed monomial, and two formally different monomials may have the same evaluation.",
+      "quantifiers": "The monomial predicate ranges over all families closed under the specified rules. Only its full-support evaluations generate the span.",
+      "scope_and_credit": "Pages three and four specify bracketing and one occurrence of each variable in every monomial. The least-family description implements that convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero evaluation has singleton zero range and the identity evaluation has full range. Proper lines and planes remain allowed subspaces.",
+      "clause": "actual-image-and-subspace",
+      "conclusion": "The entire range equals the underlying set of a submodule, which expresses the positive direction of the question.",
+      "definitions": "The range is the set of actual values and the underlying set of a field submodule is its linear subspace.",
+      "dependencies": "Function range and submodule supply the two sets in the equality. The paper’s classification is context for the open question.",
+      "hypotheses": "The inherited field, arity and polynomial premises are the conditions on the evaluation in this clause.",
+      "nonvacuity": "Every positive-arity multilinear polynomial sends the tuple of zero inputs to zero, so its evaluation range is inhabited.",
+      "quantifiers": "For each admitted evaluation a subspace may be chosen, and the range runs over all tuples of points over the coefficient field.",
+      "scope_and_credit": "Malev and Pines pose the subspace question before Lemma Eleven and isolate the dense case after Theorem Twelve. The eigenline existence question is separate.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "405b6cd5fa3b34a19d1fa9def9a7eb58460ac291b1689bc4c27f7ad41585a94b",
+  "repository": "lean4human/L4H-20261211-223503-CC5A-MalevPinesNonunitalMultilinearImagesAreSubspaces",
+  "reviewer_operation": "site-review-yYfgcyXFE6ml_IO1kuG7g0zFdvmnrXYw5BYqDZFqAis",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Pages two and three define the basis multiplication, scalar-part map, image and multilinearity. Page four supplies the root convention and page six states the field assumptions. Page eight poses the full nonunital subspace question and page nine records its remaining dense case and the separate eigenline existence question. The five clauses cover both field assumptions, the algebra, arity, the polynomial class and equality of the actual range with a subspace.",
+  "source_digest": "bd130d5075db823195af99d74e2cd6ed7d378cfaf56873495c6ef0f659c64210",
+  "target_id": "proposition"
+}
