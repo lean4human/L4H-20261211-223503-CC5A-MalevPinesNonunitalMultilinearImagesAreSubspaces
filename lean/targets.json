@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-223503-CC5A-MalevPinesNonunitalMultilinearImagesAreSubspaces",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every such field \\(F\\), every integer \\(m\\geq 1\\), and every multilinear commutative nonassociative polynomial \\(p(x_1,\\ldots,x_m)\\) over \\(F\\), is the image\n\n\\[\\operatorname{Im}_{\\widetilde M}(p)=\\{p(a_1,\\ldots,a_m)\\mid a_1,\\ldots,a_m\\in\\widetilde M\\}\\]\n\nan \\(F\\)-linear subspace of \\(\\widetilde M\\)?",
+          "title": "Are multilinear polynomial images subspaces in the nonunital rock-paper-scissors algebra?",
+          "value": "This asks whether multilinear polynomial evaluation always yields a linear subspace in the three-dimensional rock-paper-scissors algebra studied by Malev and Pines. Their classification singles out surjectivity of a Zariski dense image as the remaining case."
+        },
+        "zh": {
+          "statement": "对每个满足下列假设的域 \\(F\\)、每个整数 \\(m\\geq 1\\)，以及每个系数在 \\(F\\) 中的多线性交换非结合多项式 \\(p(x_1,\\ldots,x_m)\\)，其像\n\n\\[\\operatorname{Im}_{\\widetilde M}(p)=\\{p(a_1,\\ldots,a_m)\\mid a_1,\\ldots,a_m\\in\\widetilde M\\}\\]\n\n是否必为 \\(\\widetilde M\\) 的 \\(F\\)-线性子空间？",
+          "title": "无幺石头剪刀布代数上的多线性多项式像必为线性子空间吗？",
+          "value": "本题研究 Malev 与 Pines 所考察的三维石头剪刀布代数，询问多线性多项式的像是否总是线性子空间。原文的分类将剩余情形归结为扎里斯基稠密的像是否等于整个代数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Sergey Malev",
+          "Coby Pines"
+        ],
+        "locator": "Section Six, page eight, in the paragraph introducing the nonunital algebra before Lemma Eleven. See also the question immediately after Theorem Twelve on page nine.",
+        "path": "README.md",
+        "prior_credit": "Sergey Malev and Coby Pines posed the question and proved the classification of possible images in Lemma Eleven and Theorem Twelve of the same preprint.",
+        "revision": "033937d37a09325f73c9f815e0625a029ce0fcf9",
+        "sha256": "bd130d5075db823195af99d74e2cd6ed7d378cfaf56873495c6ef0f659c64210"
+      },
+      "state": "preparing",
+      "target_digest": "0e2a321caef8cc90423f7d7b5c91afd1b34b91b092b1c853e4e292ef7a9e23f5"
+    }
+  }
 }
