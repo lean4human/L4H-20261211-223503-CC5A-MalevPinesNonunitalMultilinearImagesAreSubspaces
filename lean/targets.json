@@ -32,11 +32,11 @@
         "locator": "Section Six, page eight, in the paragraph introducing the nonunital algebra before Lemma Eleven. See also the question immediately after Theorem Twelve on page nine.",
         "path": "README.md",
         "prior_credit": "Sergey Malev and Coby Pines posed the question and proved the classification of possible images in Lemma Eleven and Theorem Twelve of the same preprint.",
-        "revision": "033937d37a09325f73c9f815e0625a029ce0fcf9",
-        "sha256": "bd130d5075db823195af99d74e2cd6ed7d378cfaf56873495c6ef0f659c64210"
+        "revision": "432def6fe5387032faf649423401cc9322408450",
+        "sha256": "55af977be93bd10ddd27a724315215fa2531797bf3c92095b165ad5232be4b5c"
       },
       "state": "preparing",
-      "target_digest": "0e2a321caef8cc90423f7d7b5c91afd1b34b91b092b1c853e4e292ef7a9e23f5"
+      "target_digest": "690d4852d61e7f3b9af8538ce864938edc3a348d2602ba193db4cf1f194cb461"
     }
   }
 }
