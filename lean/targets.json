@@ -24,6 +24,30 @@
           "value": "本题研究 Malev 与 Pines 所考察的三维石头剪刀布代数，询问多线性多项式的像是否总是线性子空间。原文的分类将剩余情形归结为扎里斯基稠密的像是否等于整个代数。"
         }
       },
+      "review": {
+        "boundary_cases": "Positive arity includes one variable and excludes nullary terms. The zero polynomial is included, as are identically zero evaluation functions coming from polynomial identities. Characteristic two is allowed when the field contains a primitive cube root of unity.",
+        "correspondence": {
+          "conclusion": "Every value set over the given field is equal to the carrier of a linear subspace of the three-dimensional algebra.",
+          "correspondence": "The least family indexed by variable supports captures evaluations of the bracketed monomials. The linear span captures the polynomial evaluations. Equality to the carrier of a submodule expresses exactly that the actual image is a subspace.",
+          "definitions": "The algebra consists of the zero scalar-part elements of the unital algebra. The paper, rock and scissors coordinates and the bilinear extension of the basis products specify the same multiplication. Each variable occurs once per fully bracketed monomial.",
+          "hypotheses": "The standing field assumptions in Section Six require characteristic different from three and a primitive cube root of unity in the field. The polynomial has positive arity and is multilinear over that same field.",
+          "reviewer": "site-review-ngkmHI0mCXKQXNEAdWT2x75Xydj0o9DRXNfwsw9hwmQ",
+          "scope": "This is the universal subspace question on the three-dimensional algebra without a unit. The question after Theorem Twelve isolates the dense case under the paper’s list of possibilities. Realizing the two lines is a separate existence problem.",
+          "source_statement": "The paragraph before Lemma Eleven asks whether a multilinear evaluation on the algebra without a unit must be a vector space. The surrounding definitions fix the coefficient field and the meaning of evaluation."
+        },
+        "dependencies": "Mathlib supplies field and module structures, finite index sets, linear spans and ranges. The basis product and monomial-generation rules are defined in the target. The paper’s classification is explanatory context for the original question.",
+        "domains": "The variables each range independently over the same three-dimensional algebra over the coefficient field. The field quantifier includes finite fields satisfying the two assumptions, and the arity ranges over all positive integers.",
+        "evidence": {
+          "audit_sha256": "37eaad896f615c0f35b0413fea1e128ff172fc93257ffc1aa77f8e75a702e135",
+          "owner_pull_request": 2,
+          "proposal_sha256": "21f034e1a68881509bea52a59bc18774e77823228fe7e9e7fa69b636d96ee70f"
+        },
+        "nonvacuity": "The field with seven elements supplies a nontrivial cube root under the stated characteristic assumption. At arity one, the projection polynomial is the identity map on the three-dimensional space.",
+        "preparer": "site-publication-432def6fe5387032faf649423401cc9322408450",
+        "reviewer": "site-review-ngkmHI0mCXKQXNEAdWT2x75Xydj0o9DRXNfwsw9hwmQ",
+        "source_sha256": "55af977be93bd10ddd27a724315215fa2531797bf3c92095b165ad5232be4b5c",
+        "target_digest": "690d4852d61e7f3b9af8538ce864938edc3a348d2602ba193db4cf1f194cb461"
+      },
       "source": {
         "authors": [
           "Sergey Malev",
@@ -35,7 +59,7 @@
         "revision": "432def6fe5387032faf649423401cc9322408450",
         "sha256": "55af977be93bd10ddd27a724315215fa2531797bf3c92095b165ad5232be4b5c"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "690d4852d61e7f3b9af8538ce864938edc3a348d2602ba193db4cf1f194cb461"
     }
   }
