@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Characteristic zero is allowed if the root exists. In characteristic two the assumptions hold over the field with four elements. Characteristic three is excluded.",
+      "clause": "coefficient-field",
+      "conclusion": "The subspace statement must hold over each field satisfying these assumptions, with the field fixed throughout each evaluation.",
+      "definitions": "A cube root with cube equal to one and distinct from one has multiplicative order three, since three is prime.",
+      "dependencies": "The equivalence uses field arithmetic and the convention for the primitive root in Section Three. Section Six explicitly makes the two assumptions.",
+      "hypotheses": "In a field the numeral three is nonzero exactly when the characteristic differs from three. Section Six also assumes the primitive root lies in the field.",
+      "nonvacuity": "In the field with seven elements, two has cube one and differs from one. This field satisfies both premises.",
+      "quantifiers": "The target quantifies over the coefficient field first and requires existence of a suitable root in that field before ranging over arities.",
+      "scope_and_credit": "Malev and Pines set this field regime at the beginning of Section Six. The arbitrary field heading for the earlier unital result belongs to that earlier result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every triple, including zero and the individual basis vectors, is in the algebra. The coordinate sum can be arbitrary, as the defining condition is zero scalar part.",
+      "clause": "nonunital-algebra",
+      "conclusion": "The first mixed pair returns paper, the second returns rock and the third returns scissors. The product stays in the scalar-part kernel.",
+      "definitions": "Coordinates zero, one and two represent paper, rock and scissors. The six listed basis products determine the displayed bilinear product.",
+      "dependencies": "The field operations extend the basis multiplication bilinearly. The source gives the table in Section Two and identifies the scalar-part kernel in Section Six.",
+      "hypotheses": "Commutativity is reflected by the paired mixed terms in each coordinate. Each basis vector has its own diagonal term, giving the three idempotences.",
+      "nonvacuity": "The three standard coordinate vectors are linearly independent over each admitted field. The product of paper with rock is the nonzero paper vector.",
+      "quantifiers": "For each admissible field both operands range over all triples of field elements. The same coordinate product is used at every internal node of a monomial.",
+      "scope_and_credit": "The source singles out the three-dimensional algebra without a unit. Its two-dimensional trace-zero subalgebra and the ambient four-dimensional algebra appear in other statements.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At arity one the variable evaluation is a projection. Empty tuples and constant monomials of arity zero fall outside the statement.",
+      "clause": "positive-arity-and-polynomials",
+      "conclusion": "Each choice of positive arity gets the same universal subspace test for polynomials in that many variables.",
+      "definitions": "Finite indices label the variables from one through the arity in the manuscript. An evaluation function takes a tuple of algebra elements and returns an algebra element.",
+      "dependencies": "Mathlib finite indices and function types are enough to represent the tuples. The next clause specifies the membership condition for polynomial evaluations.",
+      "hypotheses": "The natural-number inequality zero less than the arity is equivalent to the manuscript’s integer inequality that the arity is at least one.",
+      "nonvacuity": "The one-variable identity polynomial uses one variable exactly once and ranges over the full algebra.",
+      "quantifiers": "The quantifier ranges over every positive natural arity, with an independent input of the same algebra for each element of the finite index type.",
+      "scope_and_credit": "The paper uses positive-arity multilinear polynomials in its definitions and in Lemma Eleven. The homogeneous single-variable conjecture permits repeated occurrences and has distinct scope.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The singleton projection covers the simplest monomial. The span includes zero and permits distinct syntactic polynomials to give the same evaluation function.",
+      "clause": "bracketed-monomials-and-span",
+      "conclusion": "Induction on the bracket tree yields membership in every closed family. The family of functions obtained by bracket trees is itself closed, so the universal predicate characterizes exactly those functions.",
+      "definitions": "A leaf projects one variable. At an internal node disjoint supports ensure each variable is used once, and the union is the support of the product.",
+      "dependencies": "The multiplication used at each node is the checked basis product. Pointwise operations on functions give the module structure in which the span is taken.",
+      "hypotheses": "With full support the admissible functions are evaluations of once-per-variable bracketed monomials. Membership in their linear span allows every finite combination over the coefficient field.",
+      "nonvacuity": "An iterated bracketed product of each variable once exists at each admitted arity. Its evaluation is nonzero on the tuple of paper basis vectors.",
+      "quantifiers": "For each support and evaluation, the predicate checks membership in every family closed under projections and products on disjoint variable supports.",
+      "scope_and_credit": "The once-per-variable convention comes from Section Two and is used in Section Three. Quotienting the presentation by equality of evaluations preserves this question about images.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero evaluation has the zero subspace as its range, and the identity at arity one has the whole space as its range. The same equality tests intermediate images.",
+      "clause": "actual-image-and-subspace",
+      "conclusion": "Set equality identifies the actual value set with the underlying set of a linear subspace. This is the affirmative proposition asked for in the original question.",
+      "definitions": "The range is formed by all input tuples of points over the coefficient field. A submodule of that field’s coordinate space is a linear subspace.",
+      "dependencies": "Mathlib supplies the range and carrier constructions. Theorem Twelve’s list is useful for locating the dense case in the paper and supplies no surjectivity assumption to the target.",
+      "hypotheses": "The range requirement applies after the coefficient field, positive arity and membership in the span of full-support monomial evaluations have been fixed.",
+      "nonvacuity": "The range is nonempty since the all-zero tuple is available. The identity evaluation also shows the condition can involve a nonzero range.",
+      "quantifiers": "For every admissible evaluation the target requires existence of a linear subspace of the same algebra whose carrier equals the entire range.",
+      "scope_and_credit": "The question before Lemma Eleven is the direct source. The final question after Theorem Twelve asks about surjectivity in the dense case. The preceding line-realization questions are independent.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "21f034e1a68881509bea52a59bc18774e77823228fe7e9e7fa69b636d96ee70f",
+  "repository": "lean4human/L4H-20261211-223503-CC5A-MalevPinesNonunitalMultilinearImagesAreSubspaces",
+  "reviewer_operation": "site-review-ngkmHI0mCXKQXNEAdWT2x75Xydj0o9DRXNfwsw9hwmQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The direct question in Section Six before Lemma Eleven is read with the abstract field convention in Section Two, the primitive-root convention in Section Three, and the standing field assumptions in Section Six. The manuscript and target account for the field, positive arity, scalar-part kernel and its products, the once-per-variable bracket trees and finite linear combinations, and the equality between the actual image and a linear subspace. The fifth alternative in Theorem Twelve leaves a surjectivity question open and is not an extra premise of the target.",
+  "source_digest": "55af977be93bd10ddd27a724315215fa2531797bf3c92095b165ad5232be4b5c",
+  "target_id": "proposition"
+}
